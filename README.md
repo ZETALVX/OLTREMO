@@ -41,5 +41,5 @@ Download the Linux edition on Patreon
 
 The release includes a getting started guide, the full user manual, a model configuration guide, installation and update instructions, and release notes. Check the system requirements before downloading your models.
 
-For help, leave a comment on the Patreon release post or on my YouTube channel. If you’re reporting an issue, please include your OLTREMO version, Linux distribution, hardware and selected models.
+For help, leave a comment here, or on the Patreon release post or on my YouTube channel. If you’re reporting an issue, please include your OLTREMO version, Linux distribution, hardware and selected models.
 Developed by ZetaLvX. Thank you for supporting my work on OLTREMO.
